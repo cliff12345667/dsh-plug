@@ -1,6 +1,8 @@
-# DSH 插件档案（dsh-plugins）
+# DSH 插件档案（dsh-plug）
 
 DeepSeek Harness（DSH）桌面端当前在用第三方插件的**索引与源码档案**。
+
+仓库地址：https://github.com/cliff12345667/dsh-plug
 
 - 快照日期：2026-12-09
 - 环境：DSH 桌面端 profile `desktop`（`~/.dsh/profiles/desktop`）
@@ -59,10 +61,10 @@ dsh-plugins/
 
 ```bash
 # 只拿索引与自研源码
-git clone <this-repo> dsh-plugins
+git clone https://github.com/cliff12345667/dsh-plug.git dsh-plug
 
 # 连上游源码一起
-git clone --recursive <this-repo> dsh-plugins
+git clone --recursive https://github.com/cliff12345667/dsh-plug.git dsh-plug
 # 已克隆后补初始化
 git submodule update --init --recursive
 ```
