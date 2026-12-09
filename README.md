@@ -4,6 +4,10 @@ DeepSeek Harness（DSH）桌面端当前在用第三方插件的**索引与源�
 
 仓库地址：https://github.com/cliff12345667/dsh-plug
 
+[![validate](https://github.com/cliff12345667/dsh-plug/actions/workflows/validate.yml/badge.svg)](https://github.com/cliff12345667/dsh-plug/actions/workflows/validate.yml)
+
+CI 每次 push 会校验两件事：`plugins.json` ↔ `.gitmodules` ↔ git index ↔ README 索引是否一致（`scripts/validate.mjs`），以及 12 个上游仓库是否可达、固定提交是否仍能拉取（`scripts/check-upstreams.sh`）。
+
 - 快照日期：2026-12-09
 - 环境：DSH 桌面端 profile `desktop`（`~/.dsh/profiles/desktop`）
 - 范围：**20 个第三方插件**。官方内置 bundle（`dsh-base`、`dsh-web-app`、`dsh-experimental-forge-bundle`、`dsh-experimental-plugin-market-bundle`、`dsh-experimental-voice-input-bundle`）随客户端分发、无公开仓库，**不在此仓库内**。
