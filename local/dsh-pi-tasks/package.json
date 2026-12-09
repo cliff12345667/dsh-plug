@@ -1,0 +1,22 @@
+{
+  "name": "dsh-pi-tasks",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pi 任务面板：在左侧实时显示 Pi 工作台编排器的项目、会话与最近任务。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-sidebar"]
+    }
+  }
+}

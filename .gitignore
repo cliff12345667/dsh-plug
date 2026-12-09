@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+pnpm-lock.yaml
+
+# build output
+dist/
+out/
+*.tsbuildinfo
+
+# secrets / local data
+.env
+.env.*
+*.log
+.credentials*
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# runtime artifacts
+cache/
+tmp/
+*.tmp
+
+# backups
+*.bak
+*.bak-*

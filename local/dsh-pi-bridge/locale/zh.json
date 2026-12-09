@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pi 桥接",
+    "description": "在 DSH 会话里直接运行 PiWorkbench 编排器：Codex/免费规划 → DSH 执行 → 独立复核，并返回过程步骤。"
+  }
+}

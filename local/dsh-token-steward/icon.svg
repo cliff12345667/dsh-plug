@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Token steward">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17223b"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe7a3"/>
+      <stop offset="0.55" stop-color="#f5b83d"/>
+      <stop offset="1" stop-color="#c47a12"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" fill="none" stroke="#36507f" stroke-width="1.5"/>
+  <circle cx="28" cy="28" r="13" fill="url(#coin)" stroke="#7a4a05" stroke-width="1.5"/>
+  <circle cx="28" cy="28" r="9.2" fill="none" stroke="#8a5608" stroke-width="1.2" opacity="0.65"/>
+  <path d="M28 21.5v13M24.2 24.2h5.6c1.8 0 3.2 1.2 3.2 2.8s-1.4 2.8-3.2 2.8h-3.6c-1.8 0-3.2 1.2-3.2 2.8s1.4 2.8 3.2 2.8h5.6" fill="none" stroke="#6b3f03" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="42" cy="42" r="8.2" fill="#dff3ff" opacity="0.16"/>
+  <circle cx="42" cy="42" r="7" fill="none" stroke="#9fe3ff" stroke-width="2.4"/>
+  <path d="M47 47l6.5 6.5" fill="none" stroke="#9fe3ff" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

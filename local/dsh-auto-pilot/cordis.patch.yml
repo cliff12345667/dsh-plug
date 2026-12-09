@@ -1,0 +1,7 @@
+# dsh-auto-pilot bundle patch: Host tool `auto_start`.
+- insert:
+    - id: auto-pilot
+      name: 'dsh-auto-pilot'
+      config:
+        analyzePath: 'C:\Users\lenovo\.dsh\team\analyze.mjs'
+        routePath: 'C:\Users\lenovo\.dsh\team\route.mjs'

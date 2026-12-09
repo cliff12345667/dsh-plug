@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto pilot",
+    "description": "At the start of a conversation, classifies difficulty with Codex and chooses lean/direct, DSH/subagents, or Pi orchestration with fallback."
+  }
+}

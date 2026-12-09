@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token 审计管家",
+    "description": "自动登记 Token 审计工作区，并在该工作区内提供只读的 token / 额度审计工具。"
+  }
+}

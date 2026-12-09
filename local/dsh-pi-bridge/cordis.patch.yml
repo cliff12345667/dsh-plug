@@ -1,0 +1,6 @@
+# dsh-pi-bridge bundle patch: Host tool `pi_task`.
+- insert:
+    - id: pi-bridge
+      name: 'dsh-pi-bridge'
+      config:
+        orchestratorPath: 'C:\Users\lenovo\AppData\Local\PiWorkbench\orchestrator\run.mjs'

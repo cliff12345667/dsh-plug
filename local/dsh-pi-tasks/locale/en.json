@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pi Tasks",
+    "description": "Live left-side panel for Pi Workbench orchestration: projects, persistent DSH sessions, and recent task status."
+  }
+}

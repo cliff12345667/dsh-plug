@@ -1,0 +1,24 @@
+{
+  "name": "dsh-auto-pilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "New-conversation autopilot: Codex classifies task difficulty, then chooses lean/direct, DSH/subagents, or Pi orchestration with fallback.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

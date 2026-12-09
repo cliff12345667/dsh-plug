@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pi bridge",
+    "description": "Run the PiWorkbench orchestrator from a DSH session: Codex/free planning, DSH execution, independent audit, with a step trace."
+  }
+}

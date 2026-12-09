@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "精简模式",
+    "description": "省 token 的 Agent 预设：更少工具 schema、更早压缩、更小的工具结果裁剪。"
+  }
+}

@@ -1,0 +1,7 @@
+# Archive steward bundle patch.
+#
+# One Host row; the browser half is declared by package.json dsh.client and
+# binds to this row's package name.
+- insert:
+    - id: archive-steward
+      name: 'dsh-archive-steward'

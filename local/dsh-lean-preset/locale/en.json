@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Lean preset",
+    "description": "Token-saving agent preset: fewer tool schemas, earlier compaction, smaller tool-result pruning."
+  }
+}

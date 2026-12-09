@@ -1,0 +1,10 @@
+# dsh-token-steward bundle patch.
+#
+# Host-only plugin: registers the dedicated Token 审计 workspace on activation
+# and exposes `token_audit` only to sessions whose cwd is that workspace.
+- insert:
+    - id: token-steward
+      name: 'dsh-token-steward'
+      config:
+        workspacePath: 'C:\Users\lenovo\Documents\deepseek-harness\token-audit-workspace'
+        workspaceTitle: 'Token 审计'

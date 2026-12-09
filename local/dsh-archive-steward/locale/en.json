@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Archive steward",
+    "description": "Registers a sidebar group for every conversation folder, so tool-generated sessions land in their own group instead of the ungrouped pile. After each conversation ends it asks below the composer whether to archive it; archived conversations stay findable through View options → All conversations (show archived) and search, with one-click undo."
+  }
+}

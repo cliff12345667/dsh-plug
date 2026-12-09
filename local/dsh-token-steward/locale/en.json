@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token steward",
+    "description": "Registers the dedicated Token 审计 workspace and exposes a read-only token/quota audit tool inside it."
+  }
+}

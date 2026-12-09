@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Work guard",
+    "description": "Keeps the screen and system awake while DeepSeek Harness is working. When work ends, “Shut down” below the composer opens a confirmation card first; turning on “Ask when done” opens that card automatically when all work finishes. Confirming starts a cancellable 60-second countdown. Auto shutdown is Windows-only; sleep blocking also supports macOS and Linux."
+  }
+}
